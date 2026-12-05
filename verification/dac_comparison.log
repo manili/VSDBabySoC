@@ -1,0 +1,12 @@
+6-bit samples: 490
+10-bit samples: 490
+
+Actual 6-bit vs 10-bit comparison
+----------------------------------
+Number of samples: 490
+RMS error: 0.02278051540175579 V
+Maximum absolute error: 0.04838709677419355 V
+RMS error: 22.78051540175579 mV
+Maximum error: 48.387096774193544 mV
+
+Theoretical 6-bit LSB/sqrt(12): 0.015121078478775913 V
