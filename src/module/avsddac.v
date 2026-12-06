@@ -6,7 +6,7 @@ module avsddac (
 );
 
    output      OUT;
-   input [9:0] D;
+   input [7:0] D;
    input       VREFH;
    input       VREFL;
    
@@ -18,7 +18,7 @@ module avsddac (
    real NaN;
    wire EN;
 
-   wire [10:0] Dext;	// unsigned extended
+   wire [8:0] Dext;	// unsigned extended
 
    assign Dext = {1'b0, D};
    assign EN = 1;
@@ -35,7 +35,7 @@ module avsddac (
          OUT <= NaN;
       end
       else if (EN == 1'b1) begin
-         OUT <= VREFL + ($itor(Dext) / 1023.0) * (VREFH - VREFL);
+         OUT <= VREFL + ($itor(Dext) / 255.0) * (VREFH - VREFL);
       end
       else begin
          OUT <= NaN;
@@ -53,7 +53,7 @@ module avsddac (
          OUT <= NaN;
       end
       else if (EN == 1'b1) begin
-         OUT <= VREFL + ($itor(Dext) / 1023.0) * (VREFH - VREFL);
+         OUT <= VREFL + ($itor(Dext) / 255.0) * (VREFH - VREFL);
       end
       else begin
          OUT <= NaN;

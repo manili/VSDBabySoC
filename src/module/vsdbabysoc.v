@@ -1,5 +1,5 @@
 module vsdbabysoc (
-   output wire OUT,
+   output wire real OUT,
    //
    input  wire reset,
    //
@@ -8,8 +8,8 @@ module vsdbabysoc (
    input  wire ENb_VCO,
    input  wire REF,
    //
-   // input  wire VREFL,
-   input  wire VREFH
+   input  wire real VREFL,
+   input  wire real VREFH
 );
 
    wire CLK;
@@ -31,8 +31,8 @@ module vsdbabysoc (
 
    avsddac dac (
       .OUT(OUT),
-      .D(RV_TO_DAC),
-      // .VREFL(VREFL),
+      .D(RV_TO_DAC[9:2]),
+      .VREFL(VREFL),
       .VREFH(VREFH)
    );
    

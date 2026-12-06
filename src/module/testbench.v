@@ -30,7 +30,7 @@ module vsdbabysoc_tb;
       .ENb_CP(ENb_CP),
       .ENb_VCO(ENb_VCO),
       .REF(REF),
-      // .VREFL(VREFL),
+      .VREFL(VREFL),
       .VREFH(VREFH)
    );
 
