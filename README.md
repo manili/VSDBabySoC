@@ -4,7 +4,8 @@
 
 The photograph below shows the hand-drawn block diagram explaining the DAC resolution study.
 
-![Hand-drawn DAC block diagram](images/additional_screenshot.png)
+<img width="1116" height="1600" alt="block diagram" src="https://github.com/user-attachments/assets/45716bfd-280b-43fe-aa34-828d49e03c94" />
+
 
 ## 2. Handwritten Predictions, Calculations and Step 4
 
